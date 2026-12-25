@@ -276,7 +276,7 @@ Step 3 provides six export actions:
 | Download PPTX | `exportPptx.ts` | Wide-layout PowerPoint presentation with slides per scenario |
 | Share | `persistence.ts` | URL with base64url-encoded session in hash fragment |
 
-All export functions receive cluster, scenarios, and results as parameters. CSV and JSON builders are pure. PDF and PPTX exports are async -- they lazy-load their heavy dependencies (`jsPDF`/`jspdf-autotable` for PDF, `pptxgenjs` for PPTX) via dynamic `import()` to keep them out of the main bundle. Both accept a `chartRefs` record to capture Recharts SVG charts as PNG data URLs via `chartCapture.ts`, and use `logoDataUrl.ts` to render the Presizion logo onto the title page.
+All export functions receive cluster, scenarios, and results as parameters. CSV and JSON builders are pure. PDF and PPTX exports are async -- they lazy-load their heavy dependencies (`jsPDF`/`jspdf-autotable` for PDF, `pptxgenjs-plus` for PPTX) via dynamic `import()` to keep them out of the main bundle. Both accept a `chartRefs` record to capture Recharts SVG charts as PNG data URLs via `chartCapture.ts`, and use `logoDataUrl.ts` to render the Presizion logo onto the title page.
 
 ### Supporting export modules
 

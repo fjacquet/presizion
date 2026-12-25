@@ -1,7 +1,7 @@
 /** PPTX deck composition root — emits slides in a fixed order onto a passed
  *  pptx instance. Pure-ish: no lazy import, no writeFile (that is the
  *  exportPptx wrapper's job), so the deck structure is unit-testable. */
-import type PptxGenJS from 'pptxgenjs';
+import type PptxGenJS from 'pptxgenjs-plus';
 import type { VsanCapacityBreakdown } from '@/types/breakdown';
 import type { OldCluster, Scenario } from '@/types/cluster';
 import type { ScenarioResult } from '@/types/results';

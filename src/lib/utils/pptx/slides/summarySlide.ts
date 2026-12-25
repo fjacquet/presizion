@@ -7,7 +7,7 @@
  * sizing-assumptions table stacked below — matching the user's hand-built layout.
  */
 
-import type PptxGenJS from 'pptxgenjs';
+import type PptxGenJS from 'pptxgenjs-plus';
 import i18n from '@/i18n';
 import type { OldCluster, Scenario } from '@/types/cluster';
 import type { ScenarioResult } from '@/types/results';

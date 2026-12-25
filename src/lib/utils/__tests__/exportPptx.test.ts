@@ -35,7 +35,7 @@ const mockAddSlide = vi.fn().mockImplementation(() => ({
   addImage: mockAddImage,
 }));
 
-vi.mock('pptxgenjs', () => {
+vi.mock('pptxgenjs-plus', () => {
   class MockPptxGenJS {
     layout = '';
     author = '';

@@ -1,6 +1,6 @@
 /** Per-scenario chart slides — capacity breakdown + min-nodes (when captured). */
 
-import type PptxGenJS from 'pptxgenjs';
+import type PptxGenJS from 'pptxgenjs-plus';
 import i18n from '@/i18n';
 import type { VsanCapacityBreakdown } from '@/types/breakdown';
 import type { Scenario } from '@/types/cluster';

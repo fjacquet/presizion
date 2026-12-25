@@ -1,6 +1,6 @@
 /** Shared slide geometry + header/KPI/footer helpers (vatlas _layout shape). */
 
-import type PptxGenJS from 'pptxgenjs';
+import type PptxGenJS from 'pptxgenjs-plus';
 import i18n from '@/i18n';
 import { PPTX_COLORS } from '../primitives/colors';
 import { SLIDE } from '../theme';
