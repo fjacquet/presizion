@@ -40,13 +40,13 @@ npm run test      # run all tests (596 tests)
 - **Per-VM exclusions**: drop decommissioned or test VMs from sizing via glob patterns, exact names, power-state toggle, or per-row overrides (rules persist; rows stay session-only — see [ADR-021](docs/adr/ADR-021-vm-exclusion-rules-persistence.md))
 - **Side-by-side comparison**: servers required, total pCores, vCPU:pCore ratio, utilization percentages
 - **Multiple sizing modes**: vCPU:pCore ratio or SPECrate2017 Int Base with auto-derive and SPEC lookup link
-- **Export**: clipboard copy, CSV, JSON, PNG (charts with legend), PDF report (jsPDF), PPTX presentation (pptxgenjs), print layout, shareable URL
+- **Export**: clipboard copy, CSV, JSON, PNG (charts with legend), PDF report (jsPDF), PPTX presentation (pptxgenjs-plus), print layout, shareable URL
 - **Dark mode**: light/dark/system toggle with localStorage persistence
 - **Session persistence**: localStorage auto-restore and base64url shareable URL hash
 
 ## Tech Stack
 
-React 19, TypeScript (strict), Vite, Tailwind v4, shadcn/ui, Zustand v5, Recharts, Zod, jsPDF + jspdf-autotable, pptxgenjs, Vitest (596 tests).
+React 19, TypeScript (strict), Vite, Tailwind v4, shadcn/ui, Zustand v5, Recharts, Zod, jsPDF + jspdf-autotable, pptxgenjs-plus, Vitest (596 tests).
 
 ## Docs
 

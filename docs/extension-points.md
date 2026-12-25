@@ -192,7 +192,7 @@ There are two patterns depending on the format complexity:
    - Use the existing `chartRefs` ref lifted to `Step3ReviewExport`.
 
 3. **Write tests** in `src/lib/utils/__tests__/exportXxx.test.ts`:
-   - Mock the document library (e.g., `vi.mock('jspdf', ...)` or `vi.mock('pptxgenjs', ...)`).
+   - Mock the document library (e.g., `vi.mock('jspdf', ...)` or `vi.mock('pptxgenjs-plus', ...)`).
    - Mock `chartCapture.ts` and `logoDataUrl.ts`.
    - Verify the export function calls the library's construction and save methods.
    - See the existing `exportPdf.test.ts` and `exportPptx.test.ts` for the mocking pattern.

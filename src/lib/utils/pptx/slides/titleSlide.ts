@@ -1,6 +1,6 @@
 /** Title slide — paper background, Arial 28pt title, muted subtitle, optional logo. */
 
-import type PptxGenJS from 'pptxgenjs';
+import type PptxGenJS from 'pptxgenjs-plus';
 import i18n from '@/i18n';
 import type { OldCluster, Scenario } from '@/types/cluster';
 import { PPTX_COLORS } from '../primitives/colors';

@@ -284,7 +284,7 @@ Output filename: `presizion-sizing-report.pdf`.
 
 **Source file:** `src/lib/utils/exportPptx.ts`
 
-`exportPptx()` is an async function that lazy-loads `pptxgenjs` via dynamic `import()` (PPTX-03) and generates a wide-layout (13.33" x 7.5") PowerPoint presentation.
+`exportPptx()` is an async function that lazy-loads `pptxgenjs-plus` via dynamic `import()` (PPTX-03) and generates a wide-layout (13.33" x 7.5") PowerPoint presentation.
 
 **Slide structure:**
 
@@ -414,7 +414,7 @@ Used for persistence and shareable URLs. Defined in `src/lib/utils/persistence.t
 | `src/lib/utils/import/fileValidation.ts` | Extension check, magic byte verification |
 | `src/lib/utils/export.ts` | CSV and JSON export builders, download helpers |
 | `src/lib/utils/exportPdf.ts` | PDF report generator (lazy-loads jsPDF + jspdf-autotable) |
-| `src/lib/utils/exportPptx.ts` | PPTX presentation generator (lazy-loads pptxgenjs) |
+| `src/lib/utils/exportPptx.ts` | PPTX presentation generator (lazy-loads pptxgenjs-plus) |
 | `src/lib/utils/chartCapture.ts` | SVG-to-PNG chart capture utility for export |
 | `src/lib/utils/logoDataUrl.ts` | Canvas-rendered Presizion logo for PDF/PPTX title pages |
 | `src/lib/utils/clipboard.ts` | Plain text summary builder, clipboard copy |

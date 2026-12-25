@@ -1,4 +1,4 @@
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 import { beforeEach } from 'vitest';
 
 // jsdom in this config does not expose a usable `localStorage`. Provide a

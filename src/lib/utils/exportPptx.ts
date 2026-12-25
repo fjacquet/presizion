@@ -40,7 +40,7 @@ export async function exportPptx(
   charts: Record<string, ChartCapture | null>,
   showStorage = true,
 ): Promise<void> {
-  const PptxGenJS = (await import('pptxgenjs')).default;
+  const PptxGenJS = (await import('pptxgenjs-plus')).default;
   const scenarioCharts = scenarios.map((s) => ({
     capacity: charts[`capacity-${s.id}`] ?? null,
     minnodes: charts[`minnodes-${s.id}`] ?? null,

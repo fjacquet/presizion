@@ -164,7 +164,7 @@ vi.mock('@/lib/utils/logoDataUrl', () => ({ getLogoDataUrl: vi.fn().mockResolved
 For PPTX:
 
 ```ts
-vi.mock('pptxgenjs', () => ({ default: vi.fn(() => mockPptx) }));
+vi.mock('pptxgenjs-plus', () => ({ default: vi.fn(() => mockPptx) }));
 ```
 
 Tests verify that the export function calls the document library's construction methods (addPage, addText, autoTable / addSlide, addTable) and save/writeFile. They do not assert pixel-level layout -- that is validated by manual review of generated documents.

@@ -11,7 +11,7 @@
  * alternating fills, and disaggregated storage-row filtering stay identical.
  */
 
-import type PptxGenJS from 'pptxgenjs';
+import type PptxGenJS from 'pptxgenjs-plus';
 import i18n from '@/i18n';
 import { FTT_POLICY_MAP } from '@/lib/sizing/vsanConstants';
 import type { OldCluster, Scenario } from '@/types/cluster';
